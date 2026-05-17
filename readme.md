@@ -1,0 +1,4 @@
+# gerador de sudoku
+___
+
+

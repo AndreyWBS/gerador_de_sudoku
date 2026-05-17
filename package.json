@@ -1,0 +1,13 @@
+{
+  "name": "gerador_de_sudoku",
+  "version": "1.0.0",
+  "description": "Esse projeto é um gerador de Sudoku desenvolvido em JavaScript. Ele utiliza algoritmos para criar tabuleiros de Sudoku válidos, garantindo que cada número de 1 a 9 apareça apenas uma vez em cada linha, coluna e região 3x3. O gerador pode ser configurado para criar tabuleiros de diferentes níveis de dificuldade, proporcionando desafios adequados para jogadores iniciantes e avançados. O código é modular e fácil de entender, permitindo que outros desenvolvedores possam contribuir ou personalizar o gerador conforme necessário.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "AndreyWBS",
+  "license": "ISC"
+}
